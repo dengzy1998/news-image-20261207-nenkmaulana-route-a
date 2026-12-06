@@ -68,4 +68,5 @@ Full refresh list: stories.md "KNOWN GAPS".
 ## Repo
 
 - https://github.com/dengzy1998/news-image-20261207-nenkmaulana-route-a
-- Commit: (see below — filled at push time)
+- Commit: 0ba73f816288aa7c6af635d4dc806b320a1c02a3 (main) — plus a
+  BUILD-NOTES commit recording this commit (see git log).
